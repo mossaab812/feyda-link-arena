@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="FeydaLink">
+<rect x="4" y="4" width="248" height="248" rx="52" fill="#f8fafd"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="8"><path d="M63 63H193V193H63Z" stroke="#6256e9"/><path d="M128 37L219 128L128 219L37 128Z" stroke="#4edec0"/></g>
+<g fill="#14213d"><circle cx="63" cy="63" r="10"/><circle cx="63" cy="193" r="10"/><circle cx="193" cy="193" r="10"/><circle cx="128" cy="37" r="10"/><circle cx="219" cy="128" r="10"/><circle cx="128" cy="219" r="10"/><circle cx="37" cy="128" r="10"/></g><circle cx="193" cy="63" r="10" fill="#4edec0"/>
+<path d="M107 177V82h53M107 124h42" fill="none" stroke="#14213d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
